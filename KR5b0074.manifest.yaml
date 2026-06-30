@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0074/v1
+canonical_location: https://kanripo.org/bkk/KR5b0074/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上洞玄靈寶五嶽真符
+  identifiers:
+    alt_id:
+    - DZ0390
+  date: '2015-08-28 23:48:21.064740'
+  source:
+    repository: kanripo
+    path: KR5b0074
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0074_000.yaml, hash: 'sha256:6f9f97d985d2e9b009bbee51827046b870e40e89c5d9547827318bf3c7c857e6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0074_000.markers.yaml, hash: 'sha256:50c1cda177128cfa8d8ae2f9ae7b04a63331d6890e3cb66e5162b9bf040266c4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0074_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1275
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f06620b8b1d6be31c257a5baed3806077c0ac1fc5762a8f1069101960b2ff1aa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
